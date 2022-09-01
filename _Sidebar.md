@@ -1,6 +1,6 @@
 ## 快速开始
 
-- [安装]()
+- [安装](https://github.com/yidun/yidun-java-sdk/wiki/%E5%AE%89%E8%A3%85)
 - [快速测试]()
 - [spring接入]()
 - [编程接入]()
