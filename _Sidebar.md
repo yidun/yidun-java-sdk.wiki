@@ -3,7 +3,7 @@
 - [安装](https://github.com/yidun/yidun-java-sdk/wiki/%E5%AE%89%E8%A3%85)
 - [快速测试](https://github.com/yidun/yidun-java-sdk/wiki/%E5%BF%AB%E9%80%9F%E6%B5%8B%E8%AF%95)
 - [spring接入](https://github.com/yidun/yidun-java-sdk/wiki/spring%E6%8E%A5%E5%85%A5)
-- [编程接入]()
+- [编程接入](https://github.com/yidun/yidun-java-sdk/wiki/%E7%BC%96%E7%A8%8B%E6%8E%A5%E5%85%A5)
 
 ## 工作原理
 
