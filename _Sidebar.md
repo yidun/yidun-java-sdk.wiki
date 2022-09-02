@@ -7,7 +7,7 @@
 
 ## 工作原理
 
-- [熔断降级]()
+- [熔断降级](https://github.com/yidun/yidun-java-sdk/wiki/%E7%86%94%E6%96%AD%E9%99%8D%E7%BA%A7)
 - [失败重试]()
 - [回调获取]()
 
