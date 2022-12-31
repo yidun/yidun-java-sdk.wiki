@@ -12,3 +12,4 @@
 ## 相关信息
 
 - [发布日志](https://github.com/yidun/yidun-java-sdk/releases)
+- [FAQ](https://github.com/yidun/yidun-java-sdk/wiki/FAQ)
